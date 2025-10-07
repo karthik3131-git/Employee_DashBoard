@@ -1,0 +1,45 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+<main>
+    <section class="row mb-5">
+        <div class="col-12">
+            <h1 id="title" class="display-4">Employee DashBoard</h1>
+            <p class="lead">
+                Employee DashBoard is a robust web application designed for easy management and tracking of employee data within your organization.
+                Effortlessly add, edit, view, and delete employee records with a modern, user-friendly interface.
+            </p>
+            <p><a href="@Url.Action("Index", "Employee")" class="btn btn-primary btn-md">View Employees &raquo;</a></p>
+        </div>
+    </section>
+
+    <div class="row">
+        <section class="col-md-4" aria-labelledby="featuresTitle">
+            <h2 id="featuresTitle">Features</h2>
+            <ul>
+                <li>Centralized employee management</li>
+                <li>Quick search and filter functionality</li>
+                <li>Responsive design for desktop & mobile</li>
+                <li>Safe editing and deletion with confirmation</li>
+            </ul>
+        </section>
+        <section class="col-md-4" aria-labelledby="techTitle">
+            <h2 id="techTitle">Technology Stack</h2>
+            <ul>
+                <li>ASP.NET MVC 5</li>
+                <li>Bootstrap 5 & jQuery</li>
+                <li>SQL Server Database</li>
+                <li>Modern secure authentication (optional)</li>
+            </ul>
+        </section>
+        <section class="col-md-4" aria-labelledby="supportTitle">
+            <h2 id="supportTitle">Contact & Support</h2>
+            <ul>
+                <li>Email: <a href="mailto:karthik110720@gmail.com">karthik110720@gmail.com</a></li>
+                <li>Phone: <a href="tel:+916382730816">+91 63827 30816</a></li>
+                <li>Documentation & FAQs</li>
+            </ul>
+        </section>
+    </div>
+</main>

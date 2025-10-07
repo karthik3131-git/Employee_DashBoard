@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|c:\\users\\karthi\\downloads\\dot_net\\consoleapplication\\webapplication\\employee\\employee\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\employee\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DD765F-6614-4875-AECA-D351ED5568D8}|Employee\\Employee.csproj|solutionrelative:employee\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T17:34:01.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T17:25:08.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T17:34:34.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "Employee\\App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "Employee\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:49:38.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T07:40:31.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T17:32:52.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T07:50:36.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T07:39:27.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Employee\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Employee\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T17:24:19.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Employee\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Employee\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:58:37.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Employee\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Employee\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:51:47.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeModel.cs",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Models\\EmployeeModel.cs",
+              "RelativeDocumentMoniker": "Employee\\Models\\EmployeeModel.cs",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Models\\EmployeeModel.cs",
+              "RelativeToolTip": "Employee\\Models\\EmployeeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T07:03:44.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "Employee\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "Employee\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:56:53.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Employee\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\KARTHI\\Downloads\\DOT_NET\\ConsoleApplication\\WebApplication\\Employee\\Employee\\Global.asax.cs",
+              "RelativeToolTip": "Employee\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:56:32.344Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

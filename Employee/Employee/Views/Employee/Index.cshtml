@@ -1,0 +1,45 @@
+﻿@model IEnumerable<Employee.Models.EmployeeModel>
+
+<h2>Employee List</h2>
+
+<p>
+    @Html.ActionLink("Create New Employee", "Create")
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>EmpID</th>
+            <th>Name</th>
+            <th>Contact No</th>
+            <th>Address</th>
+            <th>City</th>
+            <th>Department</th>
+            <th>Role</th>
+            <th>Project</th>
+            <th>Joining Date</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model)
+        {
+            <tr>
+                <td>@emp.EmpID</td>
+                <td>@emp.EmpName</td>
+                <td>@emp.ContactNo</td>
+                <td>@emp.Address</td>
+                <td>@emp.City</td>
+                <td>@emp.DepartmentName</td>
+                <td>@emp.RoleName</td>
+                <td>@emp.ProjectName</td>
+                <td>@emp.JoiningDate.ToShortDateString()</td>
+                <td>
+                    @Html.ActionLink("Edit", "Edit", new { id = emp.EmpID }) |
+                    @Html.ActionLink("Details", "Details", new { id = emp.EmpID }) |
+                    @Html.ActionLink("Delete", "Delete", new { id = emp.EmpID })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

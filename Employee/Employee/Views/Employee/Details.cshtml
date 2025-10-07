@@ -1,0 +1,44 @@
+﻿@model Employee.Models.EmployeeModel
+
+@{
+    ViewBag.Title = "Employee Details";
+}
+
+<h2 class="mb-4">@ViewBag.Title</h2>
+
+<div class="card p-4 shadow-sm mb-4" style="max-width: 700px;">
+    <h4 class="mb-3">Employee Information</h4>
+    <dl class="row">
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.EmpID)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.EmpID)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.EmpName)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.EmpName)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.ContactNo)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.ContactNo)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Address)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.Address)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.City)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.City)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.DepartmentName)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.DepartmentName)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.RoleName)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.RoleName)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.ProjectName)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.ProjectName)</dd>
+
+        <dt class="col-sm-4">@Html.DisplayNameFor(model => model.JoiningDate)</dt>
+        <dd class="col-sm-8">@Html.DisplayFor(model => model.JoiningDate)</dd>
+    </dl>
+</div>
+
+<div>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.EmpID }, new { @class = "btn btn-primary me-2" })
+    @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-secondary" })
+</div>
